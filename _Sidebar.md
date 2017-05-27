@@ -5,8 +5,8 @@
 [Console commands](https://github.com/PHLF/TA3D/wiki/Console-commands)  
 [Game guide](https://github.com/PHLF/TA3D/wiki/Game-guide)  
 [Multiplayer](https://github.com/PHLF/TA3D/wiki/Multiplayer)  
-[Q&A](https://github.com/PHLF/TA3D/wiki/Q&A)  
-***  
+[Q&A](https://github.com/PHLF/TA3D/wiki/Q&A)
+***
 [Using Mods](https://github.com/PHLF/TA3D/wiki/Mods)  
 [Modders support](https://github.com/PHLF/TA3D/wiki/Modders-support)  
 [3dMeditor](https://github.com/PHLF/TA3D/wiki/3dMeditor)  
