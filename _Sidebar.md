@@ -15,4 +15,7 @@
 [FBI tags](https://github.com/PHLF/TA3D/wiki/FBI-tags)  
 [Scripting](https://github.com/PHLF/TA3D/wiki/Scripting)
 ***
-**Contributors**
+**Contributors**  
+[Compilation](https://github.com/PHLF/TA3D/wiki/Compilation)  
+[Developers information](https://github.com/PHLF/TA3D/wiki/Developers-information)  
+[Coding style](https://github.com/PHLF/TA3D/wiki/Coding-style)
