@@ -36,4 +36,4 @@ you can select the file you want to play and when from the config menu.
 
 > **Q**: This F.**A**.**Q**. sucks! Where can I find answer on my question?
 
-**A**: Post your question in our forums or send by e-mail, we`ll answer you as soon as we can, and add your question in this F.**A**.**Q**., so others can find here what they want.
+**A**: Post your question in our forums or send by e-mail, we`ll answer you as soon as we can, and add your question in this Q&A., so others can find here what they want.
