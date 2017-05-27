@@ -189,20 +189,16 @@ The developper tools must be installed (available on all Mac OS X install CD/DVD
 
 
 ### 1 - MacPort
+1. If MacPort is not installed on your system, download and install MacPort :  
+http://www.macports.org/install.php  
+MacPort provides command line utilities. A GUI Front-End nammed 'Porticus' is available :  
+http://porticus.alittledrop.com/
+2. If MacPort is already installed on your system, make sure the port files are up-to-date :  
 
-	a - If MacPort is not installed on your system  
-	Download and install MacPort : http://www.macports.org/install.php
-
-	MacPort provides command line utilities. A GUI Front-End nammed `Porticus` is available :  http://porticus.alittledrop.com/
-
-
-	b - If MacPort is already installed on your system
-	Make sure the port files are up-to-date :
 ```bash
-	$ sudo port selfupdate
-	$ sudo port upgrade outdated
+$ sudo port selfupdate
+$ sudo port upgrade outdated
 ```
-
 
 ### 2 - CMake
 
