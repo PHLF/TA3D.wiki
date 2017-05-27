@@ -1,5 +1,5 @@
-### Information for end users
-
+**Information for end users**
+***
 [Main](https://github.com/PHLF/TA3D/wiki/Information-for-end-users)
 
 [Installation](https://github.com/PHLF/TA3D/wiki/Installation)
