@@ -1,6 +1,6 @@
 > **Q**: What is TA?
 
-**A**: TA is an abbreviation for Total Annihilation, which is a real time stragety game that was created by Cavedog Inc. nearly 20 years ago.
+**A**: TA is an abbreviation for Total Annihilation, which is a real time stragety game that was created by Cavedog Inc. nearly **20** years ago.
 
 > **Q**: What is the min/recommended specs?
 
